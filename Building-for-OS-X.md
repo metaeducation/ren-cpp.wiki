@@ -7,10 +7,7 @@ Qt setup wizard (see later) complains if Xcode is not installed.  It may well
 work without it?  All the other steps work fine just with the
 [Command Line Tools](https://developer.apple.com/library/ios/technotes/tn2339/_index.html#//apple_ref/doc/uid/DTS40014588-CH1-DOWNLOADING_COMMAND_LINE_TOOLS_IS_NOT_AVAILABLE_IN_XCODE_FOR_OS_X_10_9__HOW_CAN_I_INSTALL_THEM_ON_MY_MACHINE_).
 
-* You can use alternative GNU/GCC development environment instead of above.
-These can be installed via package tools like Homebrew or Macports.  These
-package tools could also be used to install CMake and QT.  *(Note: You will
-need Clang older than version 3.1 to use this.)*
+* You can use alternative GNU/GCC development environment instead of above. These can be installed via package tools like Homebrew or Macports.  These package tools could also be used to install CMake and QT.  *(Note: You will need Clang older than version 3.1 to use this.)*
 
 **Build with Ren Garden**
 
@@ -20,8 +17,7 @@ So from a terminal session:
 
     mkdir RenGarden
 
-This will be the working directory.  You can give it any name and place it
-anyway on your hard disk.  Examples that follow will use this nomenclature.
+This will be the working directory.  You can give it any name and place it anyway on your hard disk.  Examples that follow will use this nomenclature.
 
 **Installing QT and CMake**
 
@@ -30,14 +26,11 @@ Double click the on the downloaded QT dmg package and follow the setup wizard:
 * **Installation folder** - Set this to be your working directory
 (ie. RenGarden folder)
 
-* **Select Components** - Fine to leave this as is.  However it can be trimmed
-down to just **clang 64-bit** (and **Qt Creator**)
+* **Select Components** - Fine to leave this as is.  However it can be trimmed down to just **clang 64-bit** (and **Qt Creator**)
 
 * Click through rest of steps
 
-*(Note: Installing Qt Creator would allow you participate in the QT development
-of the project perhaps a little more easily, depending on which Qt Creator
-features wind up being used, for instance the Form and GUI designer tool.)*
+*(Note: Installing Qt Creator would allow you participate in the QT development of the project perhaps a little more easily, depending on which Qt Creator features wind up being used, for instance the Form and GUI designer tool.)*
 
 You should now have QT installed in our working directory.  Next steps:
 
@@ -83,5 +76,6 @@ If no errors are reported then you're ready to open RenGarden.
 
     open examples/workbench/
 
-This will open a Finder window on desktop.  Look for **workbench**, double
-click and enjoy :)
+This will open a Finder window on desktop.  Look for **workbench**, double click and enjoy :)
+
+[1]: http://chat.stackoverflow.com/transcript/message/20951003#20951003
