@@ -114,3 +114,10 @@ process that does it only for that session:
     echo off
     set PATH=%PATH%;C:\Qt\5.4\mingw491_32\bin
     start workbench.exe
+
+[1]: http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/
+[2]: http://www.cmake.org/download/
+[3]: http://www.qt.io/download-open-source/
+[4]: https://github.com/metaeducation/ren-c
+[5]: http://rebolsource.net/
+[6]: https://github.com/metaeducation/ren-cpp
